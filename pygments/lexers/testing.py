@@ -32,7 +32,7 @@ class GherkinLexer(RegexLexer):
 
     tokens = {
         'comments': [
-            (r'^\s*#.*$', Comment),
+            (r'^[ \t]*#.*$', Comment),
         ],
         'feature_elements': [
             (step_keywords, Keyword, "step_content_stack"),

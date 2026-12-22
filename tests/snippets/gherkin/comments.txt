@@ -1,0 +1,19 @@
+---input---
+Feature: Search
+  # immediately after heading
+
+	# after a blank line
+
+---tokens---
+'Feature'     Keyword
+':'           Keyword
+' Search'     Name.Function
+'\n'          Name.Function
+
+'  # immediately after heading' Comment
+'\n'          Name.Function
+
+'\n'          Name.Function
+
+'\t# after a blank line' Comment
+'\n'          Name.Function
